@@ -17,7 +17,7 @@ with st.sidebar:
     st.title("DCF Analyzer")
     st.markdown(
         "An automated valuation tool that extracts financial "
-        "data from any SEC 10-K filing and builds a full DCF model."
+        "data from SEC 10-K filings and builds a full DCF model."
     )
     st.divider()
 
@@ -53,7 +53,7 @@ with st.sidebar:
     st.markdown("6. Download Excel + PDF")
     st.divider()
 
-    st.markdown("**Cost per run:** ~$0.05")
+    st.markdown("**Cost per run:** a few cents")
     st.markdown(
         "Get an API key at "
         "[console.anthropic.com](https://console.anthropic.com)"
@@ -75,17 +75,17 @@ if "results" not in st.session_state:
 if not user_api_key:
     st.title("DCF Analyzer")
     st.markdown(
-        "### Automated DCF valuation from any SEC 10-K filing"
+        "### Automated DCF valuation from SEC 10-K filings"
     )
     st.markdown(
-        "This tool extracts financial statements from any 10-K PDF "
+        "This tool extracts financial statements from 10-K PDF "
         "using Claude AI, then builds a complete DCF valuation with "
         "sensitivity analysis, comparable company analysis, and "
         "downloadable Excel and PDF reports."
     )
 
     col1, col2, col3 = st.columns(3)
-    col1.info("**Step 1**\nUpload any SEC 10-K PDF")
+    col1.info("**Step 1**\nUpload SEC 10-K PDF")
     col2.info("**Step 2**\nReview + adjust assumptions")
     col3.info("**Step 3**\nDownload Excel + PDF report")
 
@@ -95,7 +95,7 @@ if not user_api_key:
         "sidebar on the left. "
         "You can get a free key at "
         "[console.anthropic.com](https://console.anthropic.com). "
-        "Each run costs approximately $0.05 in API credits."
+        "Each run costs a few cents in API credits."
     )
     st.info(
         "Your API key is used only for this browser session. "

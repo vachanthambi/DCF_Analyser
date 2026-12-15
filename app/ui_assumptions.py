@@ -125,8 +125,7 @@ def render_assumptions(data) -> DCFAssumptions:
         st.subheader("Peer Tickers for CCA")
         st.markdown(
             "Enter 2–5 ticker symbols separated by commas. "
-            "Live data will be fetched if your network allows it — "
-            "otherwise the tool uses validated research data."
+            "Peer data is fetched live from Yahoo Finance."
         )
         peers_input = st.text_input(
             "Peer Tickers",

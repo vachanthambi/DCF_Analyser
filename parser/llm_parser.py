@@ -75,7 +75,7 @@ def parse_financials_with_llm(extracted_text: str) -> FinancialData:
 
     message = client.messages.create(
         model="claude-sonnet-4-6",
-        max_tokens=2000,
+        max_tokens=4000,
         system=SYSTEM_PROMPT,
         messages=[
             {

@@ -13,7 +13,7 @@ def render_parser():
     """
     st.header("Step 1 — Upload 10-K Filing")
     st.markdown(
-        "Upload any SEC 10-K annual report PDF. The parser will "
+        "Upload a 10-K annual report PDF. The parser will "
         "automatically identify the financial statement pages and "
         "extract key figures using Claude AI."
     )
